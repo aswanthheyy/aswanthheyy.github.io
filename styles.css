@@ -4,18 +4,19 @@
    ========================================================================== */
 
 :root {
-  --bg-canvas: #F8F9FA;
-  --bg-surface: #FFFFFF;
-  --bg-subtle: #F1F3F5;
-  --text-primary: #111827;
-  --text-secondary: #374151;
-  --text-muted: #6B7280;
-  --accent-olive: #4B5320;
-  --accent-slate: #3F4E4F;
-  --accent-olive-tint: rgba(75, 83, 32, 0.08);
-  --accent-olive-border: rgba(75, 83, 32, 0.28);
-  --border-hairline: #E5E7EB;
-  --border-strong: #D1D5DB;
+  --bg-canvas: #0B0F0D;
+  --bg-surface: #111714;
+  --bg-subtle: #161E1A;
+  --text-primary: #ECFDF5;
+  --text-secondary: #A7B8B0;
+  --text-muted: #73877D;
+  --accent-olive: #22C55E;
+  --accent-slate: #4ADE80;
+  --accent-on-accent: #06120B;
+  --accent-olive-tint: rgba(34, 197, 94, 0.1);
+  --accent-olive-border: rgba(34, 197, 94, 0.32);
+  --border-hairline: #1E2923;
+  --border-strong: #2E3F36;
 
   --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -36,6 +37,7 @@
 }
 
 html {
+  color-scheme: dark;
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-height) + 16px);
   -webkit-text-size-adjust: 100%;
@@ -135,7 +137,7 @@ code {
   top: 0;
   z-index: 100;
   height: var(--header-height);
-  background-color: rgba(248, 249, 250, 0.92);
+  background-color: rgba(11, 15, 13, 0.88);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border-hairline);
 }
@@ -375,7 +377,7 @@ code {
 
 .btn-primary {
   background-color: var(--accent-olive);
-  color: #FFFFFF;
+  color: var(--accent-on-accent);
   border-color: var(--accent-olive);
 }
 
@@ -617,7 +619,8 @@ code {
 .filter-btn.is-active {
   background-color: var(--accent-olive);
   border-color: var(--accent-olive);
-  color: #FFFFFF;
+  color: var(--accent-on-accent);
+  font-weight: 600;
 }
 
 .filter-count {
