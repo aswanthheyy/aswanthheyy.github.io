@@ -1,7 +1,7 @@
 /* ==========================================================================
    Aswanth P — Cybersecurity Portfolio
    Layout: Editorial Dark Showcase matching aswanthp-portfolio.vercel.app
-   Palette: Deep Obsidian (#060608) + Studio Green (#22C55E / #4ADE80)
+   Palette: Deep Obsidian (#060608) + Crimson Red (#EF4444 / #F87171)
    ========================================================================== */
 
 :root {
@@ -20,14 +20,15 @@
   --border-subtle: #1F2028;
   --border-strong: #2E2F3A;
 
-  --accent: #22C55E;
-  --accent-bright: #4ADE80;
-  --accent-soft: #86EFAC;
-  --accent-on: #052E16;
-  --accent-tint: rgba(34, 197, 94, 0.12);
-  --accent-tint-soft: rgba(34, 197, 94, 0.08);
-  --accent-border: rgba(34, 197, 94, 0.35);
-  --accent-border-strong: rgba(34, 197, 94, 0.6);
+  --accent: #EF4444;
+  --accent-fill: #DC2626;
+  --accent-bright: #F87171;
+  --accent-soft: #FCA5A5;
+  --accent-on: #FFFFFF;
+  --accent-tint: rgba(239, 68, 68, 0.12);
+  --accent-tint-soft: rgba(239, 68, 68, 0.08);
+  --accent-border: rgba(239, 68, 68, 0.35);
+  --accent-border-strong: rgba(239, 68, 68, 0.6);
 
   --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -64,8 +65,8 @@ body {
 }
 
 ::selection {
-  background-color: rgba(34, 197, 94, 0.28);
-  color: #DCFCE7;
+  background-color: rgba(220, 38, 38, 0.3);
+  color: #FECACA;
 }
 
 h1, h2, h3, h4 {
@@ -137,7 +138,7 @@ button {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(34, 197, 94, 0.45);
+  background: rgba(239, 68, 68, 0.45);
 }
 
 /* Containers & Shared Helpers */
@@ -529,7 +530,7 @@ button {
   white-space: nowrap;
   user-select: none;
   -webkit-text-stroke: 2.5px var(--accent);
-  color: rgba(34, 197, 94, 0.04);
+  color: rgba(239, 68, 68, 0.04);
   transform: translateY(8px);
 }
 
@@ -653,12 +654,12 @@ button {
 }
 
 .btn-primary {
-  background-color: var(--accent);
+  background-color: var(--accent-fill);
   color: var(--accent-on);
 }
 
 .btn-primary:hover {
-  background-color: var(--accent-bright);
+  background-color: var(--accent);
 }
 
 .btn-outline {
@@ -833,7 +834,7 @@ button {
   white-space: nowrap;
   user-select: none;
   -webkit-text-stroke: 1.8px var(--accent);
-  color: rgba(34, 197, 94, 0.04);
+  color: rgba(239, 68, 68, 0.04);
 }
 
 .mobile-portrait-box {
